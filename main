@@ -41,6 +41,8 @@ end = time.time()
 time_insertion = end - start
 
 # Tampilkan hasil
+print("\n===============================================")
 print("Jumlah data:", n)
 print("Waktu Selection Sort :", time_selection, "detik")
 print("Waktu Insertion Sort :", time_insertion, "detik")
+print("===============================================\n")
